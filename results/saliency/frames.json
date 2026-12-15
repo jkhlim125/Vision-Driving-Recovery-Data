@@ -1,0 +1,65 @@
+[
+ {
+  "frame": "centre",
+  "image": "v01mb_normal/s18/00528.jpg",
+  "cte": 0.0001,
+  "yaw_err": 1.278,
+  "expert_steer": -0.04826,
+  "models": {
+   "normal": {
+    "steer": -0.041
+   },
+   "recovery": {
+    "steer": -0.044
+   },
+   "dagger": {
+    "steer": -0.048
+   },
+   "dart": {
+    "steer": -0.078
+   }
+  }
+ },
+ {
+  "frame": "off +2",
+  "image": "v02_recovery_s4/s02/00044.jpg",
+  "cte": 1.9028,
+  "yaw_err": -10.942,
+  "expert_steer": 1.0,
+  "models": {
+   "normal": {
+    "steer": 0.467
+   },
+   "recovery": {
+    "steer": 0.998
+   },
+   "dagger": {
+    "steer": 0.236
+   },
+   "dart": {
+    "steer": 1.02
+   }
+  }
+ },
+ {
+  "frame": "off -2",
+  "image": "v02_recovery_s4/s05/00019.jpg",
+  "cte": -2.138,
+  "yaw_err": -15.23,
+  "expert_steer": -1.0,
+  "models": {
+   "normal": {
+    "steer": 0.101
+   },
+   "recovery": {
+    "steer": -0.856
+   },
+   "dagger": {
+    "steer": -0.427
+   },
+   "dart": {
+    "steer": -0.809
+   }
+  }
+ }
+]

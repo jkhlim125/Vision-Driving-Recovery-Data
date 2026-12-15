@@ -105,3 +105,8 @@ Interpretation, added after the verdict: on minimonaco most recovery failures ar
 ## Demonstration videos (not evaluation)
 
 Clips are single runs on a fresh background with representative seeds (normal s3, recovery starts s0, DART s1, DAgger s0). Starts were chosen from the evaluation data, and each caption gives the evaluation rate for that case. For the pulse clip, the first take (node 24, 0.3 s) separated nothing: at the second pulse PD left the track too; in evaluation there, PD got back from 2 of 12 pulses and left the track in all 4 laps. The pulse used in the video (node 81, 0.4 s, first pulse) is one where evaluation separates the methods: normal got back 1/20, DART 20/20, PD 4/4.
+
+## 2026-12-15 (after publishing): system figure and CNN analyses
+
+Added the system diagram and a figure of one frame passing through PilotNet. Ran two exploratory analyses after all verdicts, not pre-registered: VisualBackProp maps for the seed-0 model of each method on three held-out frames, and steering error against the expert on the seed-4 recovery-start frames by distance from the centre. All models respond to the lane lines and road edge; they differ in the steering they give. DAgger's large error on these frames despite its 95% recovery in test 1 is reported as is.
+

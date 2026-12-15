@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 392" width="1000" height="392" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#5b616b"/></marker></defs>
+<text x="20" y="26" font-size="12" font-weight="700" letter-spacing="1.2" fill="#5b616b">COLLECT</text>
+<text x="276" y="26" font-size="12" font-weight="700" letter-spacing="1.2" fill="#5b616b">TRAIN</text>
+<text x="532" y="26" font-size="12" font-weight="700" letter-spacing="1.2" fill="#5b616b">EVALUATE</text>
+<text x="788" y="26" font-size="12" font-weight="700" letter-spacing="1.2" fill="#5b616b">JUDGE</text>
+<rect x="20" y="46" width="196" height="58" rx="4" fill="#ffffff" stroke="#9aa0a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="32" y="70" font-size="14.5" font-weight="700" fill="#1f2329">DonkeySim</text>
+<text x="32" y="90" font-size="12" fill="#5b616b">camera frame + car position</text>
+<rect x="20" y="128" width="196" height="58" rx="4" fill="#ffffff" stroke="#1f2329" stroke-width="1.5"/>
+<text x="32" y="152" font-size="14.5" font-weight="700" fill="#1f2329">Simulator client</text>
+<text x="32" y="172" font-size="12" fill="#5b616b">CTE from the centre-line map</text>
+<rect x="20" y="210" width="196" height="58" rx="4" fill="#ffffff" stroke="#1f2329" stroke-width="1.5"/>
+<text x="32" y="234" font-size="14.5" font-weight="700" fill="#1f2329">PD expert</text>
+<text x="32" y="254" font-size="12" fill="#5b616b">steer = 1.0·CTE + 5.0·ΔCTE</text>
+<rect x="20" y="292" width="196" height="58" rx="4" fill="#ffffff" stroke="#1f2329" stroke-width="1.5"/>
+<text x="32" y="316" font-size="14.5" font-weight="700" fill="#1f2329">Frame + expert steer</text>
+<text x="32" y="336" font-size="12" fill="#5b616b">who drives differs by method</text>
+<rect x="276" y="46" width="196" height="58" rx="4" fill="#ffffff" stroke="#9aa0a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="288" y="70" font-size="14.5" font-weight="700" fill="#1f2329">PilotNet CNN</text>
+<text x="288" y="90" font-size="12" fill="#5b616b">one frame → one steering value</text>
+<rect x="276" y="128" width="196" height="58" rx="4" fill="#ffffff" stroke="#1f2329" stroke-width="1.5"/>
+<text x="288" y="152" font-size="14.5" font-weight="700" fill="#1f2329">Training</text>
+<text x="288" y="172" font-size="12" fill="#5b616b">MSE to the expert's steering</text>
+<rect x="532" y="46" width="196" height="58" rx="4" fill="#ffffff" stroke="#9aa0a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="544" y="70" font-size="14.5" font-weight="700" fill="#1f2329">DonkeySim</text>
+<text x="544" y="90" font-size="12" fill="#5b616b">new background every launch</text>
+<rect x="532" y="128" width="196" height="58" rx="4" fill="#ffffff" stroke="#1f2329" stroke-width="1.5"/>
+<text x="544" y="152" font-size="14.5" font-weight="700" fill="#1f2329">Block evaluation</text>
+<text x="544" y="172" font-size="12" fill="#5b616b">all models, the same starts</text>
+<rect x="532" y="210" width="196" height="58" rx="4" fill="#ffffff" stroke="#1f2329" stroke-width="1.5"/>
+<text x="544" y="234" font-size="14.5" font-weight="700" fill="#1f2329">Closed loop, ~20 Hz</text>
+<text x="544" y="254" font-size="12" fill="#5b616b">frame → model → steer → sim</text>
+<rect x="788" y="46" width="196" height="58" rx="4" fill="#ffffff" stroke="#1f2329" stroke-width="1.5"/>
+<text x="800" y="70" font-size="14.5" font-weight="700" fill="#1f2329">Predictions, rules</text>
+<text x="800" y="90" font-size="12" fill="#5b616b">committed before each test</text>
+<rect x="788" y="128" width="196" height="58" rx="4" fill="#ffffff" stroke="#1f2329" stroke-width="1.5"/>
+<text x="800" y="152" font-size="14.5" font-weight="700" fill="#1f2329">Judge script</text>
+<text x="800" y="172" font-size="12" fill="#5b616b">paired bootstrap over blocks</text>
+<rect x="788" y="210" width="196" height="58" rx="4" fill="#ffffff" stroke="#1f2329" stroke-width="1.5"/>
+<text x="800" y="234" font-size="14.5" font-weight="700" fill="#1f2329">Verdict</text>
+<text x="800" y="254" font-size="12" fill="#5b616b">correct · wrong · no verdict</text>
+<line x1="118.0" y1="104" x2="118.0" y2="126" stroke="#5b616b" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<line x1="118.0" y1="186" x2="118.0" y2="208" stroke="#5b616b" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<line x1="118.0" y1="268" x2="118.0" y2="290" stroke="#5b616b" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<line x1="374.0" y1="104" x2="374.0" y2="126" stroke="#5b616b" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<line x1="630.0" y1="104" x2="630.0" y2="126" stroke="#5b616b" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<line x1="630.0" y1="186" x2="630.0" y2="208" stroke="#5b616b" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<line x1="886.0" y1="104" x2="886.0" y2="126" stroke="#5b616b" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<line x1="886.0" y1="186" x2="886.0" y2="208" stroke="#5b616b" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<path d="M216,321.0 H240 V157.0 H274" stroke="#5b616b" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<text x="246" y="325.0" font-size="11.5" fill="#5b616b">24k training frames per model</text>
+<line x1="472" y1="157.0" x2="530" y2="157.0" stroke="#5b616b" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<text x="475" y="150.0" font-size="11.5" fill="#5b616b">20 models</text>
+<path d="M728,239.0 H752 V157.0 H786" stroke="#5b616b" stroke-width="1.4" fill="none" marker-end="url(#a)"/>
+<text x="732" y="258.0" font-size="11.5" fill="#5b616b">episodes</text>
+<rect x="20" y="360" width="26" height="14" rx="2" fill="#fff" stroke="#1f2329" stroke-width="1.5"/><text x="54" y="372" font-size="12" fill="#5b616b">built in this project</text>
+<rect x="210" y="360" width="26" height="14" rx="2" fill="#fff" stroke="#9aa0a8" stroke-width="1.5" stroke-dasharray="5 4"/><text x="244" y="372" font-size="12" fill="#5b616b">external: simulator, model architecture</text>
+</svg>

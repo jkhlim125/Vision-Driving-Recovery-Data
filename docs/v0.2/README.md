@@ -2,6 +2,25 @@
 
 Every test, figure and demonstration behind the [main README](../../README.md). Verdict rule and setup are summarised there; every decision and its time is in the [run log](../run-log.md).
 
+## The system and the model
+
+![System: collect, train, evaluate, judge](figures/system.svg)
+
+*Solid boxes were built for this project; dashed ones are external.*
+
+The simulator sends a 160×120 camera frame and the car's position about 20 times a second. The client computes the distance from the centre line (CTE) from the track's centre-line map, because the simulator's own CTE is wrong after the car is placed at a start. The PD expert steers with 1.0 × CTE + 5.0 × (change in CTE) at a fixed throttle, and each frame is saved with that steering. The four data methods differ only in who drives while frames are saved; the label is always the expert's steering.
+
+![One frame through PilotNet](figures/cnn.png)
+
+*One frame (2.1 left of the centre, not in this model's training data) through the DART seed-0 model. Each conv panel shows three of its channels. Model −0.81, expert −1.00.*
+
+- The top 40 rows (sky and trees) are cut and the rest is resized to 66×200 and converted to YUV, as in PilotNet.
+- Five convolutional layers shrink it to 64 maps of 1×18, 1,152 numbers in all.
+- Four fully connected layers (1,152 → 100 → 50 → 10 → 1) turn those into one steering value.
+- Training minimises the squared difference from the expert's steering (Adam, learning rate 0.001, batch 128, 30 epochs, checkpoint with the lowest validation error). 252k parameters.
+
+The model gets one frame and nothing else: no CTE, no map, no earlier frames. Whether it steers back from a scene depends on whether similar scenes, with the expert's answer, were in its training data. That is what the four methods change.
+
 ## How the extra data was collected
 
 ![How the extra frames were collected](figures/collection.png)
@@ -180,9 +199,36 @@ Listed before the run as exploratory; not part of any prediction.
 
 - DART vs recovery starts in part 1: +8.6 %p; DART vs DAgger: +4.6 %p (intervals overlap 0 in the exploratory summary).
 
+### Added after the results: what the CNN responds to
+
+Not listed before the run and not part of any verdict. Scripts: [`scripts/saliency_vbp.py`](../../scripts/saliency_vbp.py), [`scripts/offcentre_error.py`](../../scripts/offcentre_error.py); numbers in [`results/saliency/`](../../results/saliency/).
+
+![Where each model responds](figures/v02_saliency.png)
+
+*VisualBackProp (Bojarski et al. 2017; bilinear upsampling here) for the seed-0 model of each method on three held-out frames. Brighter = stronger response. Titles give each model's steering.*
+
+- All four models respond to the same things: the lane lines, the road edge and cones.
+- They differ in the steering they give for them. At 2.1 left of the centre the expert steers −1.00; +10k normal gives +0.10, the wrong way, while recovery starts, DART and DAgger give −0.86, −0.81 and −0.43.
+- Three frames only; this shows what the CNN uses, not why the methods rank as they do.
+
+Steering error against the expert on all 10,000 recovery-start frames of seed 4, which no model below was trained on (the recovery-starts seed-4 model is left out). Range over seeds:
+
+| Distance from centre | 0–0.5 | 0.5–1 | 1–1.5 | 1.5–2 | 2–2.5 |
+|---|---|---|---|---|---|
+| Frames | 6,479 | 2,383 | 479 | 343 | 306 |
+| +10k normal | 0.06–0.07 | 0.13–0.14 | 0.52–0.55 | 0.84–0.95 | 0.96–1.12 |
+| +10k recovery starts | 0.04–0.05 | 0.07 | 0.07–0.11 | 0.05–0.22 | 0.08–0.36 |
+| +10k DAgger | 0.06 | 0.10–0.13 | 0.31–0.45 | 0.41–0.70 | 0.26–0.83 |
+| +10k DART | 0.08 | 0.13–0.16 | 0.28–0.32 | 0.14–0.23 | 0.03–0.09 |
+
+- Recovery-start models are tested on the kind of frames they were trained on, which favours them.
+- Frames within a bin come from the same few episodes and are not independent.
+- DAgger's error is large here yet it recovered 95% in test 1. A likely reason is that it was trained on the states it reaches when it drives, which differ from these placed starts; this was not tested. Error on fixed frames does not settle closed-loop recovery, as the open-loop figure above also shows.
+
 ## References
 
 - Bojarski et al., *End to End Learning for Self-Driving Cars*, 2016. [arXiv:1604.07316](https://arxiv.org/abs/1604.07316)
 - Ross, Gordon and Bagnell, *A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning* (DAgger), AISTATS 2011. [arXiv:1011.0686](https://arxiv.org/abs/1011.0686)
+- Bojarski et al., *VisualBackProp: Efficient Visualization of CNNs for Autonomous Driving*, ICRA 2018. [arXiv:1611.05418](https://arxiv.org/abs/1611.05418)
 - Laskey et al., *DART: Noise Injection for Robust Imitation Learning*, CoRL 2017. [arXiv:1703.09327](https://arxiv.org/abs/1703.09327)
 - Codevilla et al., *On Offline Evaluation of Vision-based Driving Models*, ECCV 2018. [arXiv:1809.04843](https://arxiv.org/abs/1809.04843)

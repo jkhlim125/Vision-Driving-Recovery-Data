@@ -43,7 +43,13 @@ The data explains the ranking: recovery-start frames stop at 2.5 from the centre
 
 ## Method
 
-- **Models:** PilotNet (one 160×120 camera frame → steering), trained from scratch on 20k expert frames + 10k extra, 5 seeds per condition.
+![System: collect, train, evaluate, judge](docs/v0.2/figures/system.svg)
+
+*Solid boxes were built for this project; dashed ones are external.*
+
+- **Model:** PilotNet turns one 160×120 camera frame into one steering value (5 convolutional and 4 fully connected layers, 252k parameters). It never sees the distance from the centre, the map or earlier frames, so it can steer back only from scenes like those it was trained on ([one frame through it](docs/v0.2/README.md#the-system-and-the-model)).
+- **Training:** from scratch, mean squared error to the expert's steering, on 14k base frames + 10k extra; 5 seeds per condition.
+- **Expert:** a PD controller on the true distance from the centre (CTE). It labels every saved frame.
 - **Extra data:** the expert drives the centre again (control), returns from random off-centre starts, drives with steering noise (DART), or labels while the model drives (DAgger).
 - **Recovery:** back within 0.5 of the centre, held for 1 s, within 10 s, without leaving the track (|CTE| > 4).
 - **Blocks:** the background changes on every launch, so each block is one launch with all models on the same starts. 12 blocks, set by a power analysis.
@@ -70,10 +76,11 @@ zsh scripts/queue_night1.sh && zsh scripts/queue_v02.sh && zsh scripts/queue_p2.
 
 ```
 src/               simulator client, PD expert, PilotNet, training, evaluation and verdict rules
-scripts/           data collection, run queues, figures, videos
+scripts/           data collection, run queues, figures, videos, exploratory CNN analyses
 manifests/         per-session collection records, DART sigma, track gate
 predictions*.json  pre-registered predictions and verdict rules
 results/blocks/    every evaluation episode (jsonl) and the judgement files
+results/saliency/  exploratory CNN analyses (no verdict)
 docs/              detailed results, v0.1, run log
 ```
 
