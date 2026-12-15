@@ -1,0 +1,70 @@
+{
+ "run": "pd_ref",
+ "policy": "pd_expert",
+ "commit": "84a8786",
+ "eval_dev": {
+  "completion_rate": 1.0,
+  "completion_nodes_mean": 108.2,
+  "recovery_rate": 1.0,
+  "recovery_rate_by_cell": {
+   "l+0_y+0": 1.0,
+   "l+0_y+15": 1.0,
+   "l+0_y-15": 1.0,
+   "l+1_y+0": 1.0,
+   "l+1_y+15": 1.0,
+   "l+1_y-15": 1.0,
+   "l-1_y+0": 1.0,
+   "l-1_y+15": 1.0,
+   "l-1_y-15": 1.0,
+   "l+2_y+0": 1.0,
+   "l+2_y+15": 1.0,
+   "l+2_y-15": 1.0,
+   "l-2_y+0": 1.0,
+   "l-2_y+15": 1.0,
+   "l-2_y-15": 1.0
+  },
+  "recovery_sec_mean_success": 2.07,
+  "nodes_before_fail_mean": null,
+  "steer_delta_mean": 0.0542,
+  "control_hz_mean": 20.03,
+  "episodes": 96
+ },
+ "eval_dev_time": "2026-12-11 03:30",
+ "protocol": {
+  "OFFTRACK_CTE": 4.0,
+  "RECOVER_CTE": 0.5,
+  "RECOVER_HOLD": 20,
+  "RECOVER_MAX_STEPS": 200,
+  "LAP_NODES": 108,
+  "LAP_MAX_SEC": 40.0,
+  "THROTTLE": 0.2
+ },
+ "eval_final": {
+  "completion_rate": 1.0,
+  "completion_nodes_mean": 108.2,
+  "recovery_rate": 1.0,
+  "recovery_rate_by_cell": {
+   "l+0_y+0": 1.0,
+   "l+0_y+15": 1.0,
+   "l+0_y-15": 1.0,
+   "l+1_y+0": 1.0,
+   "l+1_y+15": 1.0,
+   "l+1_y-15": 1.0,
+   "l-1_y+0": 1.0,
+   "l-1_y+15": 1.0,
+   "l-1_y-15": 1.0,
+   "l+2_y+0": 1.0,
+   "l+2_y+15": 1.0,
+   "l+2_y-15": 1.0,
+   "l-2_y+0": 1.0,
+   "l-2_y+15": 1.0,
+   "l-2_y-15": 1.0
+  },
+  "recovery_sec_mean_success": 1.78,
+  "nodes_before_fail_mean": null,
+  "steer_delta_mean": 0.0484,
+  "control_hz_mean": 20.0,
+  "episodes": 96
+ },
+ "eval_final_time": "2026-12-11 03:39"
+}

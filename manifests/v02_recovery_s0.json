@@ -1,0 +1,305 @@
+{
+ "name": "v02_recovery_s0",
+ "kind": "v02_recovery",
+ "mode": "recovery",
+ "seed": 0,
+ "sigma": 0.0,
+ "hold": null,
+ "policy": null,
+ "recovery_range": {
+  "lat": 2.5,
+  "yaw": 20.0,
+  "steps": 200
+ },
+ "expert": {
+  "kp": 1.0,
+  "kd": 5.0,
+  "throttle": 0.2
+ },
+ "frames_per_session": 1000,
+ "bg_per_session": true,
+ "sessions": [
+  {
+   "id": "s00",
+   "start": [
+    28,
+    2.164,
+    -11.13
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     179.6,
+     174.0,
+     122.0
+    ],
+    "top_rgb": [
+     80.3,
+     98.1,
+     92.9
+    ],
+    "md5": "ce6f13e94f"
+   },
+   "sec": 61.7,
+   "hz": 16.2,
+   "resets": 0,
+   "placements": 6,
+   "abs_cte_p95": 1.386
+  },
+  {
+   "id": "s01",
+   "start": [
+    95,
+    0.006,
+    16.43
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     139.3,
+     135.5,
+     108.0
+    ],
+    "top_rgb": [
+     84.3,
+     99.8,
+     77.3
+    ],
+    "md5": "887f33bbc2"
+   },
+   "sec": 61.9,
+   "hz": 16.15,
+   "resets": 0,
+   "placements": 6,
+   "abs_cte_p95": 1.227
+  },
+  {
+   "id": "s02",
+   "start": [
+    86,
+    -2.447,
+    3.6
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     178.8,
+     162.3,
+     150.9
+    ],
+    "top_rgb": [
+     79.9,
+     91.0,
+     74.9
+    ],
+    "md5": "33487d8083"
+   },
+   "sec": 61.8,
+   "hz": 16.17,
+   "resets": 0,
+   "placements": 6,
+   "abs_cte_p95": 1.731
+  },
+  {
+   "id": "s03",
+   "start": [
+    37,
+    1.977,
+    -8.92
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     178.4,
+     170.7,
+     126.2
+    ],
+    "top_rgb": [
+     86.5,
+     107.1,
+     96.1
+    ],
+    "md5": "9650193041"
+   },
+   "sec": 61.8,
+   "hz": 16.17,
+   "resets": 0,
+   "placements": 6,
+   "abs_cte_p95": 1.167
+  },
+  {
+   "id": "s04",
+   "start": [
+    28,
+    -2.181,
+    5.6
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     181.4,
+     173.0,
+     130.2
+    ],
+    "top_rgb": [
+     87.4,
+     107.4,
+     103.4
+    ],
+    "md5": "28de598d9d"
+   },
+   "sec": 61.8,
+   "hz": 16.17,
+   "resets": 0,
+   "placements": 6,
+   "abs_cte_p95": 1.661
+  },
+  {
+   "id": "s05",
+   "start": [
+    77,
+    -0.912,
+    -14.27
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     150.9,
+     149.7,
+     109.0
+    ],
+    "top_rgb": [
+     66.3,
+     79.9,
+     50.8
+    ],
+    "md5": "1499d90aab"
+   },
+   "sec": 61.8,
+   "hz": 16.18,
+   "resets": 0,
+   "placements": 6,
+   "abs_cte_p95": 0.947
+  },
+  {
+   "id": "s06",
+   "start": [
+    66,
+    -0.161,
+    12.1
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     176.4,
+     166.7,
+     131.4
+    ],
+    "top_rgb": [
+     74.0,
+     88.1,
+     76.5
+    ],
+    "md5": "13f3ac614d"
+   },
+   "sec": 61.9,
+   "hz": 16.16,
+   "resets": 0,
+   "placements": 6,
+   "abs_cte_p95": 1.732
+  },
+  {
+   "id": "s07",
+   "start": [
+    77,
+    0.738,
+    -13.08
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     145.7,
+     147.6,
+     99.3
+    ],
+    "top_rgb": [
+     76.5,
+     98.5,
+     80.5
+    ],
+    "md5": "a20423828a"
+   },
+   "sec": 61.9,
+   "hz": 16.17,
+   "resets": 0,
+   "placements": 6,
+   "abs_cte_p95": 1.091
+  },
+  {
+   "id": "s08",
+   "start": [
+    57,
+    0.949,
+    5.31
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     146.1,
+     144.9,
+     103.1
+    ],
+    "top_rgb": [
+     70.3,
+     86.9,
+     62.1
+    ],
+    "md5": "8583ea5d14"
+   },
+   "sec": 61.8,
+   "hz": 16.17,
+   "resets": 0,
+   "placements": 6,
+   "abs_cte_p95": 0.996
+  },
+  {
+   "id": "s09",
+   "start": [
+    85,
+    1.723,
+    8.53
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     170.4,
+     169.9,
+     105.8
+    ],
+    "top_rgb": [
+     83.1,
+     102.0,
+     82.3
+    ],
+    "md5": "0cf2589cb6"
+   },
+   "sec": 61.7,
+   "hz": 16.2,
+   "resets": 0,
+   "placements": 6,
+   "abs_cte_p95": 1.024
+  }
+ ],
+ "created": "2026-12-11 17:52",
+ "commit": "19e820b"
+}

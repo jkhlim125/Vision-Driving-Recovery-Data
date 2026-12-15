@@ -1,0 +1,207 @@
+{
+ "rule": "keep a level only if PD completes every dev lap and gets back after every pulse",
+ "pulse_secs": [],
+ "bias": [
+  0.2
+ ],
+ "raw": {
+  "pulse": {
+   "0.2": [
+    {
+     "status": "completed",
+     "pulses": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "status": "completed",
+     "pulses": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "status": "completed",
+     "pulses": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "status": "completed",
+     "pulses": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "status": "completed",
+     "pulses": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "status": "offtrack",
+     "pulses": [
+      true,
+      false,
+      false
+     ]
+    }
+   ],
+   "0.3": [
+    {
+     "status": "completed",
+     "pulses": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "status": "offtrack",
+     "pulses": [
+      true,
+      true,
+      false
+     ]
+    },
+    {
+     "status": "offtrack",
+     "pulses": [
+      true,
+      false,
+      false
+     ]
+    },
+    {
+     "status": "completed",
+     "pulses": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "status": "completed",
+     "pulses": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "status": "offtrack",
+     "pulses": [
+      true,
+      false,
+      false
+     ]
+    }
+   ],
+   "0.4": [
+    {
+     "status": "completed",
+     "pulses": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "status": "offtrack",
+     "pulses": [
+      true,
+      false,
+      false
+     ]
+    },
+    {
+     "status": "offtrack",
+     "pulses": [
+      true,
+      false,
+      false
+     ]
+    },
+    {
+     "status": "completed",
+     "pulses": [
+      true,
+      true,
+      true
+     ]
+    },
+    {
+     "status": "offtrack",
+     "pulses": [
+      false,
+      false,
+      false
+     ]
+    },
+    {
+     "status": "offtrack",
+     "pulses": [
+      true,
+      false,
+      false
+     ]
+    }
+   ]
+  },
+  "bias": {
+   "0.2": [
+    "completed",
+    "completed",
+    "completed",
+    "completed",
+    "completed",
+    "completed",
+    "completed",
+    "completed",
+    "completed",
+    "completed",
+    "completed",
+    "completed"
+   ],
+   "0.35": [
+    "completed",
+    "offtrack",
+    "completed",
+    "offtrack",
+    "completed",
+    "completed",
+    "completed",
+    "completed",
+    "completed",
+    "offtrack",
+    "completed",
+    "offtrack"
+   ],
+   "0.5": [
+    "completed",
+    "offtrack",
+    "completed",
+    "offtrack",
+    "completed",
+    "offtrack",
+    "completed",
+    "offtrack",
+    "completed",
+    "offtrack",
+    "completed",
+    "offtrack"
+   ]
+  }
+ },
+ "commit": "e482bb7",
+ "time": "2026-12-14 08:22"
+}

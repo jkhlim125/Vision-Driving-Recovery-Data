@@ -1,0 +1,242 @@
+{
+ "tag": "final",
+ "split": "final",
+ "block": 9,
+ "pair": [
+  24,
+  90
+ ],
+ "order_seed": 9017,
+ "models": {
+  "v02normal_s0": {
+   "group": "v02normal",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s0/best.pt"
+  },
+  "v02normal_s1": {
+   "group": "v02normal",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s1/best.pt"
+  },
+  "v02normal_s2": {
+   "group": "v02normal",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s2/best.pt"
+  },
+  "v02normal_s3": {
+   "group": "v02normal",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s3/best.pt"
+  },
+  "v02normal_s4": {
+   "group": "v02normal",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s4/best.pt"
+  },
+  "v02recovery_s0": {
+   "group": "v02recovery",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s0/best.pt"
+  },
+  "v02recovery_s1": {
+   "group": "v02recovery",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s1/best.pt"
+  },
+  "v02recovery_s2": {
+   "group": "v02recovery",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s2/best.pt"
+  },
+  "v02recovery_s3": {
+   "group": "v02recovery",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s3/best.pt"
+  },
+  "v02recovery_s4": {
+   "group": "v02recovery",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s4/best.pt"
+  },
+  "v02dart_s0": {
+   "group": "v02dart",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s0/best.pt"
+  },
+  "v02dart_s1": {
+   "group": "v02dart",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s1/best.pt"
+  },
+  "v02dart_s2": {
+   "group": "v02dart",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s2/best.pt"
+  },
+  "v02dart_s3": {
+   "group": "v02dart",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s3/best.pt"
+  },
+  "v02dart_s4": {
+   "group": "v02dart",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s4/best.pt"
+  },
+  "v02dagger_s0": {
+   "group": "v02dagger",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s0/best.pt"
+  },
+  "v02dagger_s1": {
+   "group": "v02dagger",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s1/best.pt"
+  },
+  "v02dagger_s2": {
+   "group": "v02dagger",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s2/best.pt"
+  },
+  "v02dagger_s3": {
+   "group": "v02dagger",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s3/best.pt"
+  },
+  "v02dagger_s4": {
+   "group": "v02dagger",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s4/best.pt"
+  },
+  "v01mb_s0": {
+   "group": "v01mb",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01mb_s0/best.pt"
+  },
+  "v01mb_s1": {
+   "group": "v01mb",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01mb_s1/best.pt"
+  },
+  "v01mb_s2": {
+   "group": "v01mb",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01mb_s2/best.pt"
+  },
+  "v01mb_s3": {
+   "group": "v01mb",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01mb_s3/best.pt"
+  },
+  "v01mb_s4": {
+   "group": "v01mb",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01mb_s4/best.pt"
+  },
+  "pd": {
+   "group": "pd",
+   "seed": null,
+   "ckpt": "pd"
+  }
+ },
+ "parts": [
+  {
+   "part": 0,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     173.5,
+     162.4,
+     131.9
+    ],
+    "top_rgb": [
+     95.7,
+     112.9,
+     119.6
+    ],
+    "md5": "f55f0abe29"
+   },
+   "started": "2026-12-12 18:51:36",
+   "commit": "6ba6afe",
+   "episodes_before": 0,
+   "finished": "2026-12-12 20:00:36",
+   "episodes": 780,
+   "minutes": 69.0,
+   "infer_ms_mean": {
+    "v02normal_s0": 3.6,
+    "v02normal_s1": 3.71,
+    "v02normal_s2": 2.4,
+    "v02normal_s3": 3.65,
+    "v02normal_s4": 2.73,
+    "v02recovery_s0": 2.8,
+    "v02recovery_s1": 3.62,
+    "v02recovery_s2": 5.24,
+    "v02recovery_s3": 3.22,
+    "v02recovery_s4": 3.02,
+    "v02dart_s0": 3.1,
+    "v02dart_s1": 4.13,
+    "v02dart_s2": 2.74,
+    "v02dart_s3": 2.5,
+    "v02dart_s4": 2.77,
+    "v02dagger_s0": 4.81,
+    "v02dagger_s1": 2.76,
+    "v02dagger_s2": 3.03,
+    "v02dagger_s3": 3.87,
+    "v02dagger_s4": 3.39,
+    "v01mb_s0": 2.99,
+    "v01mb_s1": 3.61,
+    "v01mb_s2": 2.93,
+    "v01mb_s3": 4.14,
+    "v01mb_s4": 3.7
+   }
+  },
+  {
+   "part": 1,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     165.7,
+     163.3,
+     108.4
+    ],
+    "top_rgb": [
+     73.3,
+     91.5,
+     76.7
+    ],
+    "md5": "0d2b3702a1"
+   },
+   "started": "2026-12-12 20:04:03",
+   "commit": "6ba6afe",
+   "episodes_before": 780,
+   "finished": "2026-12-12 20:07:48",
+   "episodes": 52,
+   "minutes": 3.7,
+   "infer_ms_mean": {
+    "v02normal_s0": 5.87,
+    "v02normal_s1": 3.04,
+    "v02normal_s2": 2.61,
+    "v02normal_s4": 2.71,
+    "v02recovery_s0": 2.54,
+    "v02recovery_s1": 2.43,
+    "v02recovery_s2": 2.53,
+    "v02recovery_s3": 2.52,
+    "v02recovery_s4": 3.94,
+    "v02dart_s1": 2.35,
+    "v02dart_s2": 2.13,
+    "v02dart_s3": 2.46,
+    "v02dart_s4": 2.45,
+    "v02dagger_s0": 2.2,
+    "v02dagger_s1": 3.2,
+    "v02dagger_s2": 2.48,
+    "v02dagger_s3": 2.43,
+    "v02dagger_s4": 2.53,
+    "v01mb_s0": 2.41,
+    "v01mb_s1": 2.03,
+    "v01mb_s2": 2.29,
+    "v01mb_s3": 2.54
+   }
+  }
+ ],
+ "resumed": true
+}

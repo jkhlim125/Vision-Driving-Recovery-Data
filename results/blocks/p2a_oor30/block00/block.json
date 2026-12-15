@@ -1,0 +1,138 @@
+{
+ "tag": "p2a_oor30",
+ "part": "A",
+ "block": 0,
+ "env": "donkey-generated-track-v0",
+ "models": {
+  "v02normal_s0": {
+   "group": "v02normal",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s0/best.pt"
+  },
+  "v02normal_s1": {
+   "group": "v02normal",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s1/best.pt"
+  },
+  "v02normal_s2": {
+   "group": "v02normal",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s2/best.pt"
+  },
+  "v02normal_s3": {
+   "group": "v02normal",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s3/best.pt"
+  },
+  "v02normal_s4": {
+   "group": "v02normal",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s4/best.pt"
+  },
+  "v02recovery_s0": {
+   "group": "v02recovery",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s0/best.pt"
+  },
+  "v02recovery_s1": {
+   "group": "v02recovery",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s1/best.pt"
+  },
+  "v02recovery_s2": {
+   "group": "v02recovery",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s2/best.pt"
+  },
+  "v02recovery_s3": {
+   "group": "v02recovery",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s3/best.pt"
+  },
+  "v02recovery_s4": {
+   "group": "v02recovery",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s4/best.pt"
+  },
+  "v02dart_s0": {
+   "group": "v02dart",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s0/best.pt"
+  },
+  "v02dart_s1": {
+   "group": "v02dart",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s1/best.pt"
+  },
+  "v02dart_s2": {
+   "group": "v02dart",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s2/best.pt"
+  },
+  "v02dart_s3": {
+   "group": "v02dart",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s3/best.pt"
+  },
+  "v02dart_s4": {
+   "group": "v02dart",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s4/best.pt"
+  },
+  "v02dagger_s0": {
+   "group": "v02dagger",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s0/best.pt"
+  },
+  "v02dagger_s1": {
+   "group": "v02dagger",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s1/best.pt"
+  },
+  "v02dagger_s2": {
+   "group": "v02dagger",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s2/best.pt"
+  },
+  "v02dagger_s3": {
+   "group": "v02dagger",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s3/best.pt"
+  },
+  "v02dagger_s4": {
+   "group": "v02dagger",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s4/best.pt"
+  },
+  "pd": {
+   "group": "pd",
+   "seed": null,
+   "ckpt": "pd"
+  }
+ },
+ "parts": [
+  {
+   "part": 0,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     178.0,
+     162.4,
+     145.3
+    ],
+    "top_rgb": [
+     84.5,
+     101.3,
+     100.0
+    ],
+    "md5": "5ad7406ca1"
+   },
+   "started": "2026-12-13 01:10:39",
+   "commit": "88564a2",
+   "episodes_before": 0,
+   "finished": "2026-12-13 02:59:31",
+   "episodes": 1260,
+   "minutes": 108.9
+  }
+ ]
+}

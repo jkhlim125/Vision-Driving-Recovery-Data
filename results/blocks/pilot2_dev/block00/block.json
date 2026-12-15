@@ -1,0 +1,165 @@
+{
+ "tag": "pilot2_dev",
+ "split": "dev",
+ "block": 0,
+ "pair": [
+  5,
+  72
+ ],
+ "order_seed": 17,
+ "models": {
+  "v02normal_s0": {
+   "group": "v02normal",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s0/best.pt"
+  },
+  "v02normal_s1": {
+   "group": "v02normal",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s1/best.pt"
+  },
+  "v02normal_s2": {
+   "group": "v02normal",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s2/best.pt"
+  },
+  "v02normal_s3": {
+   "group": "v02normal",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s3/best.pt"
+  },
+  "v02normal_s4": {
+   "group": "v02normal",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02normal_s4/best.pt"
+  },
+  "v02recovery_s0": {
+   "group": "v02recovery",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s0/best.pt"
+  },
+  "v02recovery_s1": {
+   "group": "v02recovery",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s1/best.pt"
+  },
+  "v02recovery_s2": {
+   "group": "v02recovery",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s2/best.pt"
+  },
+  "v02recovery_s3": {
+   "group": "v02recovery",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s3/best.pt"
+  },
+  "v02recovery_s4": {
+   "group": "v02recovery",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02recovery_s4/best.pt"
+  },
+  "v02dart_s0": {
+   "group": "v02dart",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s0/best.pt"
+  },
+  "v02dart_s1": {
+   "group": "v02dart",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s1/best.pt"
+  },
+  "v02dart_s2": {
+   "group": "v02dart",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s2/best.pt"
+  },
+  "v02dart_s3": {
+   "group": "v02dart",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s3/best.pt"
+  },
+  "v02dart_s4": {
+   "group": "v02dart",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s4/best.pt"
+  },
+  "v02dagger_s0": {
+   "group": "v02dagger",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s0/best.pt"
+  },
+  "v02dagger_s1": {
+   "group": "v02dagger",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s1/best.pt"
+  },
+  "v02dagger_s2": {
+   "group": "v02dagger",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s2/best.pt"
+  },
+  "v02dagger_s3": {
+   "group": "v02dagger",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s3/best.pt"
+  },
+  "v02dagger_s4": {
+   "group": "v02dagger",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v02dagger_s4/best.pt"
+  },
+  "pd": {
+   "group": "pd",
+   "seed": null,
+   "ckpt": "pd"
+  }
+ },
+ "parts": [
+  {
+   "part": 0,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     179.0,
+     167.6,
+     135.4
+    ],
+    "top_rgb": [
+     82.8,
+     98.5,
+     94.2
+    ],
+    "md5": "33aa104052"
+   },
+   "started": "2026-12-12 01:19:51",
+   "commit": "b1a83c1",
+   "episodes_before": 0,
+   "finished": "2026-12-12 02:21:48",
+   "episodes": 672,
+   "minutes": 61.9,
+   "infer_ms_mean": {
+    "v02normal_s0": 2.72,
+    "v02normal_s1": 2.65,
+    "v02normal_s2": 2.67,
+    "v02normal_s3": 2.62,
+    "v02normal_s4": 2.65,
+    "v02recovery_s0": 2.61,
+    "v02recovery_s1": 2.63,
+    "v02recovery_s2": 2.78,
+    "v02recovery_s3": 2.7,
+    "v02recovery_s4": 2.64,
+    "v02dart_s0": 2.62,
+    "v02dart_s1": 2.56,
+    "v02dart_s2": 2.58,
+    "v02dart_s3": 2.63,
+    "v02dart_s4": 2.61,
+    "v02dagger_s0": 2.72,
+    "v02dagger_s1": 2.67,
+    "v02dagger_s2": 2.6,
+    "v02dagger_s3": 2.56,
+    "v02dagger_s4": 2.58
+   }
+  }
+ ],
+ "resumed": false
+}

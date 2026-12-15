@@ -1,0 +1,54 @@
+{
+ "sigma": 0.6,
+ "hold": 10,
+ "target_p95": 2.0,
+ "grid": {
+  "0.1": {
+   "abs_cte_p95": 0.866,
+   "abs_cte_mean": 0.261,
+   "resets": 0
+  },
+  "0.2": {
+   "abs_cte_p95": 0.928,
+   "abs_cte_mean": 0.339,
+   "resets": 0
+  },
+  "0.3": {
+   "abs_cte_p95": 1.252,
+   "abs_cte_mean": 0.382,
+   "resets": 0
+  },
+  "0.45": {
+   "abs_cte_p95": 1.606,
+   "abs_cte_mean": 0.483,
+   "resets": 1
+  },
+  "0.6": {
+   "abs_cte_p95": 1.697,
+   "abs_cte_mean": 0.569,
+   "resets": 2
+  },
+  "0.8": {
+   "abs_cte_p95": 2.967,
+   "abs_cte_mean": 0.743,
+   "resets": 6
+  }
+ },
+ "bg": {
+  "node": 62,
+  "bottom_rgb": [
+   175.5,
+   159.4,
+   145.5
+  ],
+  "top_rgb": [
+   79.5,
+   90.8,
+   84.8
+  ],
+  "md5": "8801285a80"
+ },
+ "steps_per_node": 150,
+ "commit": "19e820b",
+ "time": "2026-12-11 17:40"
+}

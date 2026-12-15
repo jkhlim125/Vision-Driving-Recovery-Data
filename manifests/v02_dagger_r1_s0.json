@@ -1,0 +1,161 @@
+{
+ "name": "v02_dagger_r1_s0",
+ "kind": "v02_dagger",
+ "mode": "dagger",
+ "seed": 0,
+ "sigma": 0.0,
+ "hold": null,
+ "policy": "~/portfolio-data/vision-driving/runs/v01mb_s0/best.pt",
+ "recovery_range": null,
+ "expert": {
+  "kp": 1.0,
+  "kd": 5.0,
+  "throttle": 0.2
+ },
+ "frames_per_session": 1000,
+ "bg_per_session": true,
+ "sessions": [
+  {
+   "id": "s00",
+   "start": [
+    52,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     180.7,
+     164.9,
+     147.0
+    ],
+    "top_rgb": [
+     74.6,
+     91.0,
+     87.3
+    ],
+    "md5": "d010fd13eb"
+   },
+   "sec": 56.0,
+   "hz": 17.86,
+   "resets": 2,
+   "placements": null,
+   "abs_cte_p95": 0.945
+  },
+  {
+   "id": "s01",
+   "start": [
+    76,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     179.4,
+     176.6,
+     116.4
+    ],
+    "top_rgb": [
+     96.2,
+     116.0,
+     114.2
+    ],
+    "md5": "3be9697f47"
+   },
+   "sec": 54.0,
+   "hz": 18.52,
+   "resets": 1,
+   "placements": null,
+   "abs_cte_p95": 1.054
+  },
+  {
+   "id": "s02",
+   "start": [
+    76,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     74.3,
+     82.4,
+     81.0
+    ],
+    "top_rgb": [
+     77.1,
+     90.8,
+     70.3
+    ],
+    "md5": "0e2a86c94f"
+   },
+   "sec": 52.0,
+   "hz": 19.23,
+   "resets": 0,
+   "placements": null,
+   "abs_cte_p95": 1.049
+  },
+  {
+   "id": "s03",
+   "start": [
+    96,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     163.1,
+     145.2,
+     143.2
+    ],
+    "top_rgb": [
+     72.9,
+     88.1,
+     76.4
+    ],
+    "md5": "dcd2aa5ee3"
+   },
+   "sec": 52.0,
+   "hz": 19.23,
+   "resets": 0,
+   "placements": null,
+   "abs_cte_p95": 1.022
+  },
+  {
+   "id": "s04",
+   "start": [
+    36,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     180.0,
+     171.1,
+     130.9
+    ],
+    "top_rgb": [
+     98.0,
+     118.2,
+     133.7
+    ],
+    "md5": "f4e0d7dea2"
+   },
+   "sec": 51.9,
+   "hz": 19.26,
+   "resets": 0,
+   "placements": null,
+   "abs_cte_p95": 1.069
+  }
+ ],
+ "created": "2026-12-11 18:17",
+ "commit": "19e820b"
+}

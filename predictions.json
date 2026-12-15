@@ -1,0 +1,25 @@
+{
+ "_about": "v0.2 rules, fixed 2026-12-11 before any v0.2 data was collected (log.md same date). Read by src/evaluation/v02_rules.py. Not experiment-kit judge.py format: that judge resamples episodes only, while our episodes share a background per block.",
+ "metric": "recovery rate on final-split blocks (30 recovery episodes per model per block), cell = (group, seed, block)",
+ "control": "v02normal",
+ "alpha_familywise": 0.05,
+ "primary": [
+  {"id": "P1", "condition": "v02recovery", "direction": ">", "text": "recovery-start data raises recovery over normal-added data"},
+  {"id": "P2", "condition": "v02dart", "direction": ">", "text": "DART data raises recovery over normal-added data"},
+  {"id": "P3", "condition": "v02dagger", "direction": ">", "text": "DAgger data raises recovery over normal-added data"}
+ ],
+ "verdict_rule": "Bonferroni: each comparison uses a (1 - 0.05/3) two-stage bootstrap interval (blocks paired, seeds within group). correct = mean diff >= delta and interval lower > 0; wrong = interval upper < 0, or the whole interval inside (-delta, +delta); otherwise no verdict. Judged once, after all k final blocks.",
+ "k_rule": {
+  "deltas": [0.10, 0.15, 0.20],
+  "k_candidates": [6, 9, 12, 15, 18, 24],
+  "power": 0.8,
+  "text": "From pilot2_dev (6 dev blocks, v0.2 models): per primary comparison, bootstrap q80 variance components (control = base, condition = vs). Take the first delta in [0.10, 0.15, 0.20] for which some k in the candidates gives power >= 0.8 for all three comparisons at alpha 0.05/3; k = the smallest such. None -> stop and re-plan with the user."
+ },
+ "exploratory": [
+  "completion rate and nodes travelled per condition",
+  "v02normal vs v01mb (effect of 10k more normal frames on 10 more backgrounds)",
+  "DAgger vs DART vs recovery-start ordering",
+  "recovery rate by offset x heading cell",
+  "visited-state |CTE| distribution of each added dataset"
+ ]
+}

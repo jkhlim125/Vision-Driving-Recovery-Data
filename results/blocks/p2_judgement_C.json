@@ -1,0 +1,70 @@
+{
+ "family": "C",
+ "tags": [
+  "p2c_minimonaco-track",
+  "p2c_warren-track"
+ ],
+ "delta": 0.15,
+ "alpha_per_comparison": 0.016666666666666666,
+ "verdicts": {
+  "C-recovery-v02recovery": {
+   "metric": "recovery",
+   "condition": "v02recovery",
+   "vs": "v02normal",
+   "diff": 0.0026,
+   "ci": [
+    -0.11,
+    0.1113
+   ],
+   "verdict": "틀림",
+   "blocks": 8
+  },
+  "C-recovery-v02dart": {
+   "metric": "recovery",
+   "condition": "v02dart",
+   "vs": "v02normal",
+   "diff": -0.0742,
+   "ci": [
+    -0.2378,
+    0.055
+   ],
+   "verdict": "판정 없음",
+   "blocks": 8
+  },
+  "C-recovery-v02dagger": {
+   "metric": "recovery",
+   "condition": "v02dagger",
+   "vs": "v02normal",
+   "diff": -0.1067,
+   "ci": [
+    -0.2886,
+    0.0258
+   ],
+   "verdict": "판정 없음",
+   "blocks": 8
+  }
+ },
+ "rates": {
+  "recovery": {
+   "v02normal": 0.3258,
+   "v02recovery": 0.3284,
+   "v02dart": 0.2517,
+   "v02dagger": 0.2192
+  }
+ },
+ "pd": {
+  "recovery": {
+   "p2c_minimonaco-track:00": 1.0,
+   "p2c_minimonaco-track:01": 1.0,
+   "p2c_minimonaco-track:02": 1.0,
+   "p2c_minimonaco-track:03": 1.0,
+   "p2c_warren-track:00": 1.0,
+   "p2c_warren-track:01": 1.0,
+   "p2c_warren-track:02": 1.0,
+   "p2c_warren-track:03": 1.0
+  }
+ },
+ "dropped_blocks": {
+  "recovery": []
+ }
+}

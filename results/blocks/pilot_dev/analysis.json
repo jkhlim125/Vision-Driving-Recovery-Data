@@ -1,0 +1,225 @@
+{
+ "tag": "pilot_dev",
+ "blocks": [
+  "00",
+  "01",
+  "02",
+  "03",
+  "04",
+  "05"
+ ],
+ "episodes": 1728,
+ "groups": {
+  "pd": {
+   "seeds": [
+    null
+   ],
+   "recovery_mean": 1.0,
+   "recovery_ci95": [
+    1.0,
+    1.0
+   ],
+   "recovery_by_block": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "recovery_by_seed": [
+    1.0
+   ],
+   "completion": "12/12",
+   "nodes_travelled_completion_mean": 108.2,
+   "var_components": null
+  },
+  "v01": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "recovery_mean": 0.6352,
+   "recovery_ci95": [
+    0.437,
+    0.7889
+   ],
+   "recovery_by_block": [
+    0.8,
+    0.722,
+    0.167,
+    0.856,
+    0.678,
+    0.589
+   ],
+   "recovery_by_seed": [
+    0.611,
+    0.65,
+    0.644
+   ],
+   "completion": "3/36",
+   "nodes_travelled_completion_mean": 46.5,
+   "var_components": {
+    "mean": 0.6351851851851852,
+    "sd_seed": 0.014907119849998674,
+    "sd_block": 0.24680676702009935,
+    "sd_seed_x_block": 0.0,
+    "sd_binomial": 0.07736663820936598,
+    "ms_e": 0.0013209876543209872,
+    "S": 3,
+    "B": 6
+   }
+  },
+  "v01mb": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "recovery_mean": 0.6122,
+   "recovery_ci95": [
+    0.5311,
+    0.69
+   ],
+   "recovery_by_block": [
+    0.673,
+    0.733,
+    0.52,
+    0.647,
+    0.64,
+    0.46
+   ],
+   "recovery_by_seed": [
+    0.611,
+    0.656,
+    0.617,
+    0.561,
+    0.617
+   ],
+   "completion": "37/60",
+   "nodes_travelled_completion_mean": 83.1,
+   "var_components": {
+    "mean": 0.6122222222222221,
+    "sd_seed": 0.028544961285922554,
+    "sd_block": 0.10012954571916287,
+    "sd_seed_x_block": 0.0,
+    "sd_binomial": 0.08690139154151591,
+    "ms_e": 0.0019074074074074076,
+    "S": 5,
+    "B": 6
+   }
+  }
+ },
+ "pairs": {
+  "v01 - pd": {
+   "diff": -0.3648,
+   "ci95": [
+    -0.563,
+    -0.2111
+   ]
+  },
+  "v01mb - pd": {
+   "diff": -0.3878,
+   "ci95": [
+    -0.4689,
+    -0.31
+   ]
+  },
+  "v01mb - v01": {
+   "diff": -0.023,
+   "ci95": [
+    -0.1544,
+    0.1389
+   ]
+  }
+ },
+ "mixed_model": {
+  "reference": "pd",
+  "effects": {
+   "C(group, Treatment(reference='pd'))[T.v01]": {
+    "coef": -0.3648,
+    "ci95": [
+     -0.4468,
+     -0.2828
+    ]
+   },
+   "C(group, Treatment(reference='pd'))[T.v01mb]": {
+    "coef": -0.3878,
+    "ci95": [
+     -0.4857,
+     -0.2898
+    ]
+   }
+  },
+  "converged": true
+ },
+ "background": {
+  "00": [
+   178.0,
+   163.4,
+   143.3
+  ],
+  "01": [
+   171.3,
+   156.6,
+   140.2
+  ],
+  "02": [
+   176.7,
+   159.2,
+   149.9
+  ],
+  "03": [
+   179.2,
+   163.0,
+   146.6
+  ],
+  "04": [
+   149.5,
+   150.1,
+   98.2
+  ],
+  "05": [
+   168.9,
+   167.0,
+   108.5
+  ]
+ },
+ "power": {
+  "base_group": "v01mb",
+  "vs": "v01",
+  "p0": 0.6122,
+  "delta": 0.1,
+  "components_point": {
+   "sd_seed": 0.0285,
+   "sd_block": 0.1001,
+   "sd_seed_x_block": 0.0,
+   "sd_gxb": 0.1398,
+   "diff_by_block_power_minus_vs": [
+    -0.127,
+    0.011,
+    0.353,
+    -0.209,
+    -0.038,
+    -0.129
+   ]
+  },
+  "components_used_q80": {
+   "sd_seed": 0.0384,
+   "sd_block": 0.1126,
+   "sd_seed_x_block": 0.0,
+   "sd_gxb": 0.1641
+  },
+  "power_by_k": {
+   "3": 0.25,
+   "6": 0.21,
+   "9": 0.252,
+   "12": 0.342
+  },
+  "chosen_k": null,
+  "rule": "smallest k in {3,6,9,12} with power >= 0.8; none -> stop and re-plan (log.md)"
+ }
+}

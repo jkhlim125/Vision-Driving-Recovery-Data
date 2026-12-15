@@ -1,0 +1,29 @@
+{
+ "_about": "v0.2 part 2 rules (outside the training range), fixed 2026-12-13 before any part-2 evaluation episode (log.md same date). Read by src/evaluation/p2_rules.py. Part 2 was designed after the part-1 verdict (log.md 2026-12-12 23:55).",
+ "models": "v0.2 x 20 (4 conditions x seeds 0-4) + PD; v0.1 excluded (user decision 2026-12-12)",
+ "control": "v02normal",
+ "conditions": ["v02recovery", "v02dart", "v02dagger"],
+ "delta": 0.15,
+ "alpha_familywise": 0.05,
+ "verdict_rule": "Per family, Bonferroni over (metrics x 3 comparisons). Two-stage bootstrap interval (blocks paired, seeds within group), 20000 draws. correct = mean diff >= delta and interval lower > 0; wrong = interval upper < 0, or the whole interval inside (-delta, +delta); otherwise no verdict. Judged once per family after all its blocks.",
+ "families": {
+  "A": {"metrics": ["oor_pd_ok"], "report_only": ["oor"], "blocks": 12,
+        "text": "Starts outside the recovery-start data range: lateral 2.5/3/3.5 (both sides) x heading 0/+-20/+-30 deg at the final nodes, 2 nodes per block, all 30 cells (changed 2026-12-13 01:10 before any complete block: the dev-node pre-filter removed 15 cells, mostly the right side because of one dev node). Primary metric oor_pd_ok = recovery over the starts (block, node, cell) that PD recovered from in the same block; recovery over all 30 cells is reported outside the family. Success = part-1 recovery (|CTE|<0.5 for 20 steps within 200 steps)."},
+  "B": {"metrics": ["pulse_pd_ok", "bias_pd_ok"], "report_only": ["pulse", "bias"], "blocks": 12,
+        "text": "Disturbance laps from the centre of a final node. pulse: steering forced to +-1 for 0.2/0.3/0.4 s at steps 60/160/260, sides alternate; one outcome per scheduled pulse, success = |CTE|<1.0 held 20 steps before the next pulse (last pulse: within 100 steps after it ends); a pulse not reached because the lap went off track counts as failure. bias: +-0.2/0.35/0.5 added to executed steering all lap (side flips every block); success = lap completed. Changed 2026-12-14 10:50 (calibrate-dist kept no pulse level and only bias 0.2, each dropped level failing at one or two dev nodes): all levels run in every block; primary metrics count only pulses (block, level, pulse index) PD got back from and bias laps (block, level) PD completed in the same block; all-level rates are reported outside the family."},
+  "C": {"metrics": ["recovery"], "blocks_per_track": 4,
+        "text": "Part-1 start cells (lateral 0/+-1/+-2 x heading 0/+-15) and a lap on tracks never used for training. Candidate tracks in this order: minimonaco, thunderhill, warren, roboracingleague, avc-sparkfun, waveshare, circuit-launch, mountain, warehouse, generated-roads; the first two that pass gate-track (PD recovers every cell and completes every lap at 6 evenly spaced nodes) are used, 4 blocks each, pooled. Car placed 0.5 higher (place_lift) on these tracks. If none pass, part C is dropped and the reason recorded."}
+ },
+ "predictions": {
+  "A": "each of recovery-start, DART, DAgger > normal-added on recovery rate from out-of-range starts",
+  "B": "each of the three > normal-added on pulse recovery and on lap completion under bias",
+  "C": "each of the three > normal-added on recovery rate on unseen tracks"
+ },
+ "exploratory": [
+  "recovery rate by lateral distance and heading (where each method breaks down)",
+  "ordering among the three methods; recovery-start expected to drop more than DART/DAgger outside its range",
+  "pulse recovery by pulse length, bias completion and mean |CTE| by bias size",
+  "completion on unseen tracks",
+  "blocks needed: part-1 power check used for k = 12 is informative only; outcomes are binary as in part 1"
+ ]
+}

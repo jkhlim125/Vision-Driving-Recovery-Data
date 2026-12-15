@@ -1,0 +1,67 @@
+{
+ "run": "v02dart_s0",
+ "train": {
+  "data": "v01mb_normal,v02_dart_s0",
+  "split": {
+   "train": [
+    "s00",
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "v02_dart_s0/s00",
+    "v02_dart_s0/s01",
+    "v02_dart_s0/s02",
+    "v02_dart_s0/s03",
+    "v02_dart_s0/s04",
+    "v02_dart_s0/s05",
+    "v02_dart_s0/s06",
+    "v02_dart_s0/s07",
+    "v02_dart_s0/s08",
+    "v02_dart_s0/s09"
+   ],
+   "val": [
+    "s14",
+    "s15",
+    "s16"
+   ],
+   "test": [
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  "seed": 0,
+  "epochs": 30,
+  "bs": 128,
+  "lr": 0.001,
+  "device": "mps",
+  "n_train": 24000,
+  "n_val": 3000,
+  "n_test": 3000,
+  "best_epoch": 25,
+  "val_mae": 0.03996,
+  "test_mae": 0.03979,
+  "test_mae_predict_zero": 0.30153,
+  "test_mae_predict_train_mean": 0.3395,
+  "train_steer_abs_lt_0.05": 0.201,
+  "train_steer_mean_std": [
+   0.1758,
+   0.5287
+  ],
+  "train_sec": 535.3,
+  "load_sec": 5.1,
+  "ckpt": "~/portfolio-data/vision-driving/runs/v02dart_s0/best.pt",
+  "commit": "19e820b",
+  "time": "2026-12-11 19:04"
+ }
+}

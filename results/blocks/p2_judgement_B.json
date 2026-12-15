@@ -1,0 +1,148 @@
+{
+ "family": "B",
+ "tags": [
+  "p2b_dist6"
+ ],
+ "delta": 0.15,
+ "alpha_per_comparison": 0.008333333333333333,
+ "verdicts": {
+  "B-pulse_pd_ok-v02recovery": {
+   "metric": "pulse_pd_ok",
+   "condition": "v02recovery",
+   "vs": "v02normal",
+   "diff": 0.2807,
+   "ci": [
+    0.1016,
+    0.5056
+   ],
+   "verdict": "맞음",
+   "blocks": 12
+  },
+  "B-pulse_pd_ok-v02dart": {
+   "metric": "pulse_pd_ok",
+   "condition": "v02dart",
+   "vs": "v02normal",
+   "diff": 0.6419,
+   "ci": [
+    0.3463,
+    0.9111
+   ],
+   "verdict": "맞음",
+   "blocks": 12
+  },
+  "B-pulse_pd_ok-v02dagger": {
+   "metric": "pulse_pd_ok",
+   "condition": "v02dagger",
+   "vs": "v02normal",
+   "diff": 0.3807,
+   "ci": [
+    0.121,
+    0.6977
+   ],
+   "verdict": "맞음",
+   "blocks": 12
+  },
+  "B-bias_pd_ok-v02recovery": {
+   "metric": "bias_pd_ok",
+   "condition": "v02recovery",
+   "vs": "v02normal",
+   "diff": 0.5417,
+   "ci": [
+    0.1083,
+    0.8574
+   ],
+   "verdict": "맞음",
+   "blocks": 12
+  },
+  "B-bias_pd_ok-v02dart": {
+   "metric": "bias_pd_ok",
+   "condition": "v02dart",
+   "vs": "v02normal",
+   "diff": 0.8,
+   "ci": [
+    0.4111,
+    1.0
+   ],
+   "verdict": "맞음",
+   "blocks": 12
+  },
+  "B-bias_pd_ok-v02dagger": {
+   "metric": "bias_pd_ok",
+   "condition": "v02dagger",
+   "vs": "v02normal",
+   "diff": 0.3194,
+   "ci": [
+    -0.1139,
+    0.75
+   ],
+   "verdict": "판정 없음",
+   "blocks": 12
+  }
+ },
+ "rates": {
+  "pulse_pd_ok": {
+   "v02normal": 0.3278,
+   "v02recovery": 0.6085,
+   "v02dart": 0.9696,
+   "v02dagger": 0.7085
+  },
+  "bias_pd_ok": {
+   "v02normal": 0.1083,
+   "v02recovery": 0.65,
+   "v02dart": 0.9083,
+   "v02dagger": 0.4278
+  }
+ },
+ "pd": {
+  "pulse_pd_ok": {
+   "p2b_dist6:00": 1.0,
+   "p2b_dist6:01": 1.0,
+   "p2b_dist6:02": 1.0,
+   "p2b_dist6:03": 1.0,
+   "p2b_dist6:04": 1.0,
+   "p2b_dist6:05": 1.0,
+   "p2b_dist6:06": 1.0,
+   "p2b_dist6:07": 1.0,
+   "p2b_dist6:08": 1.0,
+   "p2b_dist6:09": 1.0,
+   "p2b_dist6:10": 1.0,
+   "p2b_dist6:11": 1.0
+  },
+  "bias_pd_ok": {
+   "p2b_dist6:00": 1.0,
+   "p2b_dist6:01": 1.0,
+   "p2b_dist6:02": 1.0,
+   "p2b_dist6:03": 1.0,
+   "p2b_dist6:04": 1.0,
+   "p2b_dist6:05": 1.0,
+   "p2b_dist6:06": 1.0,
+   "p2b_dist6:07": 1.0,
+   "p2b_dist6:08": 1.0,
+   "p2b_dist6:09": 1.0,
+   "p2b_dist6:10": 1.0,
+   "p2b_dist6:11": 1.0
+  }
+ },
+ "pd_ok_pulses": 64,
+ "dropped_blocks": {
+  "pulse_pd_ok": [],
+  "bias_pd_ok": []
+ },
+ "pd_ok_bias": 26,
+ "report_only": {
+  "pulse": {
+   "v02normal": 0.2204,
+   "v02recovery": 0.387,
+   "v02dart": 0.6167,
+   "v02dagger": 0.4241,
+   "pd": 0.5926
+  },
+  "bias": {
+   "v02normal": 0.05,
+   "v02recovery": 0.5056,
+   "v02dart": 0.7,
+   "v02dagger": 0.3278,
+   "pd": 0.7222
+  }
+ }
+}

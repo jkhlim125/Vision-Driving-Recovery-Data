@@ -1,0 +1,114 @@
+{
+ "tag": "pilot2_dev",
+ "blocks": [
+  "00",
+  "01",
+  "02",
+  "03",
+  "04",
+  "05"
+ ],
+ "dropped_blocks": [],
+ "pd_by_block": {
+  "00": 1.0,
+  "01": 1.0,
+  "02": 1.0,
+  "03": 1.0,
+  "04": 1.0,
+  "05": 1.0
+ },
+ "control": "v02normal",
+ "p0": 0.5967,
+ "alpha_per_comparison": 0.016666666666666666,
+ "components_q80": {
+  "v02recovery": {
+   "sd_seed": 0.04,
+   "sd_block": 0.0865,
+   "sd_seed_x_block": 0.0,
+   "sd_gxb": 0.0745
+  },
+  "v02dart": {
+   "sd_seed": 0.04,
+   "sd_block": 0.0865,
+   "sd_seed_x_block": 0.0,
+   "sd_gxb": 0.0612
+  },
+  "v02dagger": {
+   "sd_seed": 0.04,
+   "sd_block": 0.0865,
+   "sd_seed_x_block": 0.0,
+   "sd_gxb": 0.0695
+  }
+ },
+ "power": {
+  "0.1": {
+   "6": {
+    "v02recovery": 0.317,
+    "v02dart": 0.366,
+    "v02dagger": 0.326
+   },
+   "9": {
+    "v02recovery": 0.376,
+    "v02dart": 0.434,
+    "v02dagger": 0.389
+   },
+   "12": {
+    "v02recovery": 0.47,
+    "v02dart": 0.541,
+    "v02dagger": 0.49
+   },
+   "15": {
+    "v02recovery": 0.513,
+    "v02dart": 0.586,
+    "v02dagger": 0.547
+   },
+   "18": {
+    "v02recovery": 0.626,
+    "v02dart": 0.691,
+    "v02dagger": 0.653
+   },
+   "24": {
+    "v02recovery": 0.646,
+    "v02dart": 0.71,
+    "v02dagger": 0.668
+   }
+  },
+  "0.15": {
+   "6": {
+    "v02recovery": 0.647,
+    "v02dart": 0.731,
+    "v02dagger": 0.682
+   },
+   "9": {
+    "v02recovery": 0.758,
+    "v02dart": 0.826,
+    "v02dagger": 0.79
+   },
+   "12": {
+    "v02recovery": 0.847,
+    "v02dart": 0.903,
+    "v02dagger": 0.869
+   },
+   "15": {
+    "v02recovery": 0.898,
+    "v02dart": 0.934,
+    "v02dagger": 0.909
+   },
+   "18": {
+    "v02recovery": 0.94,
+    "v02dart": 0.955,
+    "v02dagger": 0.946
+   },
+   "24": {
+    "v02recovery": 0.962,
+    "v02dart": 0.983,
+    "v02dagger": 0.973
+   }
+  }
+ },
+ "chosen": {
+  "delta": 0.15,
+  "k": 12
+ },
+ "rule": "From pilot2_dev (6 dev blocks, v0.2 models): per primary comparison, bootstrap q80 variance components (control = base, condition = vs). Take the first delta in [0.10, 0.15, 0.20] for which some k in the candidates gives power >= 0.8 for all three comparisons at alpha 0.05/3; k = the smallest such. None -> stop and re-plan with the user."
+}

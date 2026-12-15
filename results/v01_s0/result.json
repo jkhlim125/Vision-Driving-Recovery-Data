@@ -1,0 +1,128 @@
+{
+ "run": "v01_s0",
+ "train": {
+  "data": "v01_normal",
+  "split": {
+   "train": [
+    "s00",
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ],
+   "val": [
+    "s14",
+    "s15",
+    "s16"
+   ],
+   "test": [
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  "seed": 0,
+  "epochs": 30,
+  "bs": 128,
+  "lr": 0.001,
+  "device": "mps",
+  "n_train": 14000,
+  "n_val": 3000,
+  "n_test": 3000,
+  "best_epoch": 14,
+  "val_mae": 0.05781,
+  "test_mae": 0.05183,
+  "test_mae_predict_zero": 0.30019,
+  "test_mae_predict_train_mean": 0.33803,
+  "train_steer_abs_lt_0.05": 0.28,
+  "train_steer_mean_std": [
+   0.174,
+   0.4151
+  ],
+  "train_sec": 317.4,
+  "load_sec": 0.8,
+  "ckpt": "~/portfolio-data/vision-driving/runs/v01_s0/best.pt",
+  "commit": "84a8786",
+  "time": "2026-12-11 03:09"
+ },
+ "policy": "cnn:~/portfolio-data/vision-driving/runs/v01_s0/best.pt",
+ "commit": "d556b53",
+ "eval_dev": {
+  "completion_rate": 0.5,
+  "completion_nodes_mean": 93.7,
+  "recovery_rate": 0.733,
+  "recovery_rate_by_cell": {
+   "l+0_y+0": 1.0,
+   "l+0_y+15": 0.833,
+   "l+0_y-15": 1.0,
+   "l+1_y+0": 0.667,
+   "l+1_y+15": 0.333,
+   "l+1_y-15": 1.0,
+   "l-1_y+0": 1.0,
+   "l-1_y+15": 0.833,
+   "l-1_y-15": 0.833,
+   "l+2_y+0": 0.5,
+   "l+2_y+15": 0.333,
+   "l+2_y-15": 0.833,
+   "l-2_y+0": 0.833,
+   "l-2_y+15": 0.5,
+   "l-2_y-15": 0.5
+  },
+  "recovery_sec_mean_success": 1.75,
+  "nodes_before_fail_mean": 16.9,
+  "steer_delta_mean": 0.0421,
+  "control_hz_mean": 19.99,
+  "episodes": 96,
+  "infer_ms_mean": 4.13,
+  "infer_ms_p99": 8.64
+ },
+ "eval_dev_time": "2026-12-11 03:49",
+ "protocol": {
+  "OFFTRACK_CTE": 4.0,
+  "RECOVER_CTE": 0.5,
+  "RECOVER_HOLD": 20,
+  "RECOVER_MAX_STEPS": 200,
+  "LAP_NODES": 108,
+  "LAP_MAX_SEC": 40.0,
+  "THROTTLE": 0.2
+ },
+ "eval_final": {
+  "completion_rate": 0.167,
+  "completion_nodes_mean": 70.3,
+  "recovery_rate": 0.744,
+  "recovery_rate_by_cell": {
+   "l+0_y+0": 1.0,
+   "l+0_y+15": 0.667,
+   "l+0_y-15": 1.0,
+   "l+1_y+0": 0.667,
+   "l+1_y+15": 0.333,
+   "l+1_y-15": 1.0,
+   "l-1_y+0": 1.0,
+   "l-1_y+15": 0.833,
+   "l-1_y-15": 1.0,
+   "l+2_y+0": 0.333,
+   "l+2_y+15": 0.333,
+   "l+2_y-15": 1.0,
+   "l-2_y+0": 0.833,
+   "l-2_y+15": 0.833,
+   "l-2_y-15": 0.333
+  },
+  "recovery_sec_mean_success": 1.69,
+  "nodes_before_fail_mean": 19.5,
+  "steer_delta_mean": 0.0401,
+  "control_hz_mean": 20.02,
+  "episodes": 96,
+  "infer_ms_mean": 3.99,
+  "infer_ms_p99": 7.91
+ },
+ "eval_final_time": "2026-12-11 03:59"
+}

@@ -1,0 +1,301 @@
+{
+ "name": "v02_dart_s1",
+ "kind": "v02_dart",
+ "mode": "dart",
+ "seed": 1,
+ "sigma": 0.6,
+ "hold": 10,
+ "policy": null,
+ "recovery_range": null,
+ "expert": {
+  "kp": 1.0,
+  "kd": 5.0,
+  "throttle": 0.2
+ },
+ "frames_per_session": 1000,
+ "bg_per_session": true,
+ "sessions": [
+  {
+   "id": "s00",
+   "start": [
+    77,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     179.2,
+     161.4,
+     152.0
+    ],
+    "top_rgb": [
+     77.4,
+     89.8,
+     81.6
+    ],
+    "md5": "ffcd181506"
+   },
+   "sec": 61.7,
+   "hz": 16.2,
+   "resets": 5,
+   "placements": null,
+   "abs_cte_p95": 2.717
+  },
+  {
+   "id": "s01",
+   "start": [
+    19,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     165.6,
+     151.0,
+     136.0
+    ],
+    "top_rgb": [
+     85.7,
+     98.6,
+     87.4
+    ],
+    "md5": "ba8bd4df1d"
+   },
+   "sec": 61.8,
+   "hz": 16.17,
+   "resets": 5,
+   "placements": null,
+   "abs_cte_p95": 2.506
+  },
+  {
+   "id": "s02",
+   "start": [
+    68,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     175.5,
+     163.4,
+     137.1
+    ],
+    "top_rgb": [
+     86.6,
+     99.5,
+     100.3
+    ],
+    "md5": "4436ba6e50"
+   },
+   "sec": 57.9,
+   "hz": 17.27,
+   "resets": 3,
+   "placements": null,
+   "abs_cte_p95": 2.87
+  },
+  {
+   "id": "s03",
+   "start": [
+    38,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     178.2,
+     173.3,
+     119.7
+    ],
+    "top_rgb": [
+     83.3,
+     100.3,
+     94.0
+    ],
+    "md5": "d65b8cae67"
+   },
+   "sec": 61.9,
+   "hz": 16.14,
+   "resets": 5,
+   "placements": null,
+   "abs_cte_p95": 2.096
+  },
+  {
+   "id": "s04",
+   "start": [
+    18,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     181.8,
+     163.0,
+     154.6
+    ],
+    "top_rgb": [
+     84.9,
+     96.5,
+     96.3
+    ],
+    "md5": "621c645a40"
+   },
+   "sec": 61.7,
+   "hz": 16.2,
+   "resets": 5,
+   "placements": null,
+   "abs_cte_p95": 2.698
+  },
+  {
+   "id": "s05",
+   "start": [
+    55,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     172.2,
+     160.7,
+     114.0
+    ],
+    "top_rgb": [
+     86.0,
+     89.4,
+     71.6
+    ],
+    "md5": "d8f268f692"
+   },
+   "sec": 58.0,
+   "hz": 17.25,
+   "resets": 3,
+   "placements": null,
+   "abs_cte_p95": 2.855
+  },
+  {
+   "id": "s06",
+   "start": [
+    96,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     157.8,
+     142.4,
+     134.3
+    ],
+    "top_rgb": [
+     95.9,
+     107.3,
+     102.0
+    ],
+    "md5": "34eae82ffb"
+   },
+   "sec": 54.0,
+   "hz": 18.52,
+   "resets": 1,
+   "placements": null,
+   "abs_cte_p95": 3.742
+  },
+  {
+   "id": "s07",
+   "start": [
+    56,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     178.3,
+     174.6,
+     116.8
+    ],
+    "top_rgb": [
+     91.5,
+     114.0,
+     111.7
+    ],
+    "md5": "f123b89492"
+   },
+   "sec": 63.7,
+   "hz": 15.69,
+   "resets": 6,
+   "placements": null,
+   "abs_cte_p95": 2.34
+  },
+  {
+   "id": "s08",
+   "start": [
+    96,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     161.4,
+     158.7,
+     112.9
+    ],
+    "top_rgb": [
+     81.3,
+     103.6,
+     90.0
+    ],
+    "md5": "b1a0b7c730"
+   },
+   "sec": 57.9,
+   "hz": 17.27,
+   "resets": 3,
+   "placements": null,
+   "abs_cte_p95": 2.573
+  },
+  {
+   "id": "s09",
+   "start": [
+    57,
+    0.0,
+    0.0
+   ],
+   "frames": 1000,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     179.5,
+     167.6,
+     138.6
+    ],
+    "top_rgb": [
+     68.5,
+     81.9,
+     66.7
+    ],
+    "md5": "1a5ac1b4d8"
+   },
+   "sec": 57.9,
+   "hz": 17.28,
+   "resets": 3,
+   "placements": null,
+   "abs_cte_p95": 2.875
+  }
+ ],
+ "created": "2026-12-11 19:37",
+ "commit": "19e820b"
+}

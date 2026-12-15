@@ -1,0 +1,18 @@
+{
+ "env": "donkey-minimonaco-track-v0",
+ "nodes": [
+  0,
+  51,
+  101,
+  152,
+  203,
+  253
+ ],
+ "total_nodes": 304,
+ "pass": true,
+ "statuses": {
+  "recovered": 90,
+  "completed": 6
+ },
+ "time": "2026-12-14 16:31"
+}

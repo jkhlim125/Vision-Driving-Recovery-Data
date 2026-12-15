@@ -1,0 +1,83 @@
+{
+ "family": "A",
+ "tags": [
+  "p2a_oor30"
+ ],
+ "delta": 0.15,
+ "alpha_per_comparison": 0.016666666666666666,
+ "verdicts": {
+  "A-oor_pd_ok-v02recovery": {
+   "metric": "oor_pd_ok",
+   "condition": "v02recovery",
+   "vs": "v02normal",
+   "diff": 0.3,
+   "ci": [
+    0.1978,
+    0.4086
+   ],
+   "verdict": "맞음",
+   "blocks": 12
+  },
+  "A-oor_pd_ok-v02dart": {
+   "metric": "oor_pd_ok",
+   "condition": "v02dart",
+   "vs": "v02normal",
+   "diff": 0.8054,
+   "ci": [
+    0.7574,
+    0.8558
+   ],
+   "verdict": "맞음",
+   "blocks": 12
+  },
+  "A-oor_pd_ok-v02dagger": {
+   "metric": "oor_pd_ok",
+   "condition": "v02dagger",
+   "vs": "v02normal",
+   "diff": 0.5818,
+   "ci": [
+    0.3775,
+    0.7573
+   ],
+   "verdict": "맞음",
+   "blocks": 12
+  }
+ },
+ "rates": {
+  "oor_pd_ok": {
+   "v02normal": 0.1813,
+   "v02recovery": 0.4814,
+   "v02dart": 0.9867,
+   "v02dagger": 0.7631
+  }
+ },
+ "pd": {
+  "oor_pd_ok": {
+   "p2a_oor30:00": 1.0,
+   "p2a_oor30:01": 1.0,
+   "p2a_oor30:02": 1.0,
+   "p2a_oor30:03": 1.0,
+   "p2a_oor30:04": 1.0,
+   "p2a_oor30:05": 1.0,
+   "p2a_oor30:06": 1.0,
+   "p2a_oor30:07": 1.0,
+   "p2a_oor30:08": 1.0,
+   "p2a_oor30:09": 1.0,
+   "p2a_oor30:10": 1.0,
+   "p2a_oor30:11": 1.0
+  }
+ },
+ "pd_ok_starts": 646,
+ "dropped_blocks": {
+  "oor_pd_ok": []
+ },
+ "report_only": {
+  "oor": {
+   "v02normal": 0.1915,
+   "v02recovery": 0.4364,
+   "v02dart": 0.9697,
+   "v02dagger": 0.7455,
+   "pd": 0.8986
+  }
+ }
+}

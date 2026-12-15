@@ -1,0 +1,18 @@
+{
+ "env": "donkey-warren-track-v0",
+ "nodes": [
+  0,
+  50,
+  99,
+  148,
+  198,
+  248
+ ],
+ "total_nodes": 297,
+ "pass": true,
+ "statuses": {
+  "completed": 6,
+  "recovered": 90
+ },
+ "time": "2026-12-14 16:54"
+}

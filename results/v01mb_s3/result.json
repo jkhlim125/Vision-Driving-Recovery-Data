@@ -1,0 +1,57 @@
+{
+ "run": "v01mb_s3",
+ "train": {
+  "data": "v01mb_normal",
+  "split": {
+   "train": [
+    "s00",
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13"
+   ],
+   "val": [
+    "s14",
+    "s15",
+    "s16"
+   ],
+   "test": [
+    "s17",
+    "s18",
+    "s19"
+   ]
+  },
+  "seed": 3,
+  "epochs": 30,
+  "bs": 128,
+  "lr": 0.001,
+  "device": "mps",
+  "n_train": 14000,
+  "n_val": 3000,
+  "n_test": 3000,
+  "best_epoch": 30,
+  "val_mae": 0.02852,
+  "test_mae": 0.02873,
+  "test_mae_predict_zero": 0.30153,
+  "test_mae_predict_train_mean": 0.339,
+  "train_steer_abs_lt_0.05": 0.28,
+  "train_steer_mean_std": [
+   0.1743,
+   0.4164
+  ],
+  "train_sec": 315.1,
+  "load_sec": 0.5,
+  "ckpt": "~/portfolio-data/vision-driving/runs/v01mb_s3/best.pt",
+  "commit": "337a3c4",
+  "time": "2026-12-11 13:05"
+ }
+}

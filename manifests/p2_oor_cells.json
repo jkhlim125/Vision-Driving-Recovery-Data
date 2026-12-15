@@ -1,0 +1,144 @@
+{
+ "rule": "keep a cell only if PD recovers from it at all 6 dev nodes",
+ "cells": [
+  "l+2.5_y+0",
+  "l+2.5_y+20",
+  "l-2.5_y+0",
+  "l-2.5_y+20",
+  "l-2.5_y+30",
+  "l-2.5_y-20",
+  "l-2.5_y-30",
+  "l-3.0_y+0",
+  "l-3.0_y+20",
+  "l-3.0_y+30",
+  "l-3.0_y-20",
+  "l-3.5_y+0",
+  "l-3.5_y+20",
+  "l-3.5_y+30",
+  "l-3.5_y-20"
+ ],
+ "excluded": {
+  "l+2.5_y-20": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "recovered",
+   "recovered"
+  ],
+  "l+2.5_y+30": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "recovered",
+   "timeout",
+   "recovered"
+  ],
+  "l+2.5_y-30": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "recovered",
+   "recovered"
+  ],
+  "l+3.0_y+0": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "recovered",
+   "recovered"
+  ],
+  "l+3.0_y+20": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "timeout",
+   "recovered"
+  ],
+  "l+3.0_y-20": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "recovered",
+   "recovered"
+  ],
+  "l+3.0_y+30": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "timeout",
+   "recovered"
+  ],
+  "l+3.0_y-30": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "recovered",
+   "recovered"
+  ],
+  "l-3.0_y-30": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "recovered",
+   "recovered"
+  ],
+  "l+3.5_y+0": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "timeout",
+   "recovered"
+  ],
+  "l+3.5_y+20": [
+   "recovered",
+   "recovered",
+   "timeout",
+   "offtrack",
+   "timeout",
+   "recovered"
+  ],
+  "l+3.5_y-20": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "recovered",
+   "recovered"
+  ],
+  "l+3.5_y+30": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "timeout",
+   "offtrack"
+  ],
+  "l+3.5_y-30": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "offtrack",
+   "recovered"
+  ],
+  "l-3.5_y-30": [
+   "recovered",
+   "recovered",
+   "recovered",
+   "offtrack",
+   "offtrack",
+   "recovered"
+  ]
+ },
+ "commit": "14ef2cd",
+ "time": "2026-12-13 00:23"
+}

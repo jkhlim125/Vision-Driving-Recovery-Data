@@ -1,0 +1,93 @@
+{
+ "tag": "pilot_dev",
+ "split": "dev",
+ "block": 2,
+ "pair": [
+  32,
+  42
+ ],
+ "order_seed": 2017,
+ "models": {
+  "v01mb_s0": {
+   "group": "v01mb",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01mb_s0/best.pt"
+  },
+  "v01mb_s1": {
+   "group": "v01mb",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01mb_s1/best.pt"
+  },
+  "v01mb_s2": {
+   "group": "v01mb",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01mb_s2/best.pt"
+  },
+  "v01mb_s3": {
+   "group": "v01mb",
+   "seed": 3,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01mb_s3/best.pt"
+  },
+  "v01mb_s4": {
+   "group": "v01mb",
+   "seed": 4,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01mb_s4/best.pt"
+  },
+  "v01_s0": {
+   "group": "v01",
+   "seed": 0,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01_s0/best.pt"
+  },
+  "v01_s1": {
+   "group": "v01",
+   "seed": 1,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01_s1/best.pt"
+  },
+  "v01_s2": {
+   "group": "v01",
+   "seed": 2,
+   "ckpt": "~/portfolio-data/vision-driving/runs/v01_s2/best.pt"
+  },
+  "pd": {
+   "group": "pd",
+   "seed": null,
+   "ckpt": "pd"
+  }
+ },
+ "parts": [
+  {
+   "part": 0,
+   "bg": {
+    "node": 62,
+    "bottom_rgb": [
+     176.7,
+     159.2,
+     149.9
+    ],
+    "top_rgb": [
+     77.6,
+     92.8,
+     86.7
+    ],
+    "md5": "f985431e1d"
+   },
+   "started": "2026-12-11 14:02:28",
+   "commit": "337a3c4",
+   "episodes_before": 0,
+   "finished": "2026-12-11 14:27:23",
+   "episodes": 288,
+   "minutes": 24.9,
+   "infer_ms_mean": {
+    "v01mb_s0": 3.02,
+    "v01mb_s1": 2.79,
+    "v01mb_s2": 2.96,
+    "v01mb_s3": 2.77,
+    "v01mb_s4": 2.77,
+    "v01_s0": 2.73,
+    "v01_s1": 2.84,
+    "v01_s2": 3.19
+   }
+  }
+ ],
+ "resumed": false
+}
