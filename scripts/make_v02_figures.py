@@ -3,8 +3,8 @@
 Usage: .venv/bin/python -m scripts.make_v02_figures [--out DIR]
 1) v02_recovery_by_offset.png  recovery rate by start offset, heading 0 and 15 degrees, per condition
 2) v02_openloop_vs_closedloop.png  test MAE (open-loop) vs final recovery rate (closed-loop), one dot per seed
-Colours: dataviz reference palette, light mode slots 1-3 (blue, orange, aqua) + grey baseline; every series
-is directly labelled because orange/aqua sit under 3:1 contrast on white.
+Colours: the portfolio site palette (navy, brick, green) + grey baseline; every series is directly
+labelled because brick and green are hard to tell apart with red-green colour blindness.
 """
 from __future__ import annotations
 
@@ -20,9 +20,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = [("v02normal", "+10k normal", "#8a8f98"), ("v02recovery", "+10k recovery starts", "#257de0"),
-          ("v02dart", "+10k DART", "#f47230"), ("v02dagger", "+10k DAgger", "#00b894")]
-INK, INK2, GRID = "#1f2329", "#5b616b", "#e6e8eb"
+GROUPS = [("v02normal", "+10k normal", "#8c8c8c"), ("v02recovery", "+10k recovery starts", "#2b519c"),
+          ("v02dart", "+10k DART", "#a83825"), ("v02dagger", "+10k DAgger", "#007439")]
+INK, INK2, GRID = "#0c0d12", "#666666", "#e6e8eb"
 
 
 def style(ax):

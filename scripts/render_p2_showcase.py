@@ -19,7 +19,7 @@ from scripts.render_showcase import (BG, DATA, F_B, F_L, F_S, F_T, FPS, INK, INK
                                      panel, write_video)
 
 F_O = font(30, True)
-AMBER = (240, 150, 40)
+AMBER = (183, 121, 31)   # muted ochre for disturbance banners
 TITLE = {"normal": "+10k normal", "recovery": "+10k recovery starts", "dagger": "+10k DAgger",
          "dart": "+10k DART", "pd": "PD expert (sees true offset)"}
 

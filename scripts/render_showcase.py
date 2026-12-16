@@ -29,10 +29,10 @@ FONT = "/System/Library/Fonts/HelveticaNeue.ttc"
 FPS = 20
 SC = 3                                   # camera 160x120 -> 480x360
 BG, INK, INK2, GRID = (18, 20, 24), (235, 237, 240), (150, 156, 166), (60, 64, 72)
-RED, GREEN, EXPERT = (235, 98, 99), (10, 172, 35), (255, 255, 255)
-# method colours: dataviz default dark slots 1-3 (blue, orange, aqua), validated all-pairs on this surface
+RED, GREEN, EXPERT = (168, 56, 37), (0, 116, 57), (255, 255, 255)   # site brick and green
+# method colours: the site palette (grey baseline, navy, brick, green), same as the skill map and figures
 # (CVD dE >= 11, normal-vision dE >= 16.6 incl. the grey baseline); grey = the baseline condition
-COL = {"normal": (107, 112, 120), "recovery": (51, 140, 237), "dart": (231, 102, 36), "dagger": (0, 168, 136),
+COL = {"normal": (140, 140, 140), "recovery": (43, 81, 156), "dart": (168, 56, 37), "dagger": (0, 116, 57),
        "pd": (235, 237, 240)}
 SHORT = {"normal": "normal", "recovery": "recovery starts", "dart": "DART", "dagger": "DAgger", "pd": "PD expert"}
 NAME = {"normal": "+10k normal driving", "recovery": "+10k recovery starts", "dart": "+10k DART (noisy expert)",
@@ -102,8 +102,14 @@ def panel(clip, t, show_expert=True, title=None, steer_label=None):
         else:
             txt, c = "LAP DONE", GREEN
         tw = d.textlength(txt, font=F_B)
-        d.rectangle([W / 2 - tw / 2 - 16, head + H / 2 - 34, W / 2 + tw / 2 + 16, head + H / 2 + 32], fill=c)
-        d.text((W / 2 - tw / 2, head + H / 2 - 27), txt, font=F_B, fill=(255, 255, 255))
+        box = [W / 2 - tw / 2 - 16, head + H / 2 - 34, W / 2 + tw / 2 + 16, head + H / 2 + 32]
+        # outcome banners are neutral so they never repeat a method colour: solid light = recovered, outline = off track
+        if c is RED:
+            d.rectangle(box, fill=BG, outline=(255, 255, 255), width=4)
+            d.text((W / 2 - tw / 2, head + H / 2 - 27), txt, font=F_B, fill=(255, 255, 255))
+        else:
+            d.rectangle(box, fill=INK)
+            d.text((W / 2 - tw / 2, head + H / 2 - 27), txt, font=F_B, fill=BG)
     d.text((W - 80, head + 8), f"{i / FPS:4.1f} s", font=F_M, fill=(255, 255, 255), stroke_width=2,
            stroke_fill=(0, 0, 0))
     y = head + H + 10

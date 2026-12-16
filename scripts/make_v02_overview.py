@@ -26,8 +26,8 @@ from scripts.make_v02_figures import INK, INK2, style
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = Path("~/portfolio-data/vision-driving").expanduser()
-GROUPS = [("v02normal", "+10k normal", "#8a8f98"), ("v02recovery", "+10k recovery starts", "#257de0"),
-          ("v02dagger", "+10k DAgger", "#00b894"), ("v02dart", "+10k DART", "#f47230")]
+GROUPS = [("v02normal", "+10k normal", "#8c8c8c"), ("v02recovery", "+10k recovery starts", "#2b519c"),
+          ("v02dagger", "+10k DAgger", "#007439"), ("v02dart", "+10k DART", "#a83825")]
 PD = ("pd", "PD expert", INK)
 
 
@@ -125,9 +125,9 @@ def oor_grid(out):
 
 
 def visited(out):
-    sets = [("v01mb_normal", "base data (all methods)", "#c9ccd1"), ("v02_normal_s*", "+10k normal", "#8a8f98"),
-            ("v02_recovery_s*", "+10k recovery starts", "#257de0"), ("v02_dagger_r*", "+10k DAgger", "#00b894"),
-            ("v02_dart_s*", "+10k DART", "#f47230")]
+    sets = [("v01mb_normal", "base data (all methods)", "#c9ccd1"), ("v02_normal_s*", "+10k normal", "#8c8c8c"),
+            ("v02_recovery_s*", "+10k recovery starts", "#2b519c"), ("v02_dagger_r*", "+10k DAgger", "#007439"),
+            ("v02_dart_s*", "+10k DART", "#a83825")]
     xs = np.linspace(0, 4, 161)
     fig, ax = plt.subplots(figsize=(7.2, 3.8))
     style(ax)
@@ -144,8 +144,8 @@ def visited(out):
     ax.set_ylim(0.01, 100)
     ax.set_yticks([0.01, 0.1, 1, 10, 100])
     ax.set_yticklabels(["0.01", "0.1", "1", "10", "100"])
-    ax.axvspan(0, 2, color="#257de0", alpha=0.05)
-    ax.axvspan(2.5, 3.5, color="#f47230", alpha=0.06)
+    ax.axvspan(0, 2, color="#2b519c", alpha=0.05)
+    ax.axvspan(2.5, 3.5, color="#a83825", alpha=0.06)
     ax.text(1.0, 0.013, "part-1 starts", color=INK2, fontsize=8.5, ha="center")
     ax.text(3.0, 0.013, "part-2 starts", color=INK2, fontsize=8.5, ha="center")
     ax.set_xlabel("distance from centre line |CTE| (sim units)", color=INK2, fontsize=10)

@@ -17,7 +17,7 @@ boxes = {
     'L': (3, 2, False, "Verdict", "correct · wrong · no verdict"),
 }
 ys = [46, 128, 210, 292]
-INK, INK2, LINE = "#1f2329", "#5b616b", "#9aa0a8"
+INK, INK2, LINE = "#0c0d12", "#666666", "#9a9a9a"
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">',
      '<rect width="100%" height="100%" fill="#ffffff"/>',
      f'<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="{INK2}"/></marker></defs>']

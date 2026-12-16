@@ -120,7 +120,7 @@ Offset {±2.5, ±3, ±3.5} × heading {0°, ±20°, ±30°}, 30 cells, beyond th
 
 ![Steering pulse](figures/p2_pulse.gif)
 
-*Demonstration, first pulse of a lap: 0.4 s at full lock (orange band). Evaluation for this pulse: normal 1/20, DART 20/20, PD 4/4.*
+*Demonstration, first pulse of a lap: 0.4 s at full lock (ochre banner). Evaluation for this pulse: normal 1/20, DART 20/20, PD 4/4.*
 
 ![Disturbance strength](figures/p2_disturbance_by_level.png)
 

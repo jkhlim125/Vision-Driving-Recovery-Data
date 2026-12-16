@@ -5,7 +5,7 @@ Usage: .venv/bin/python -m scripts.make_p2_figures [--out DIR]
 2) p2_disturbance_by_level.png pulse get-back rate by pulse length, lap completion by steering bias
 3) p2_unseen_tracks.png        recovery and lap completion on the two unseen tracks
 All rates here are over every start / pulse / lap (PD included as the reference line), not the PD-filtered
-primary metrics of the verdicts. Colours as make_v02_figures (dataviz light palette, direct labels).
+primary metrics of the verdicts. Colours as make_v02_figures (site palette, direct labels).
 """
 from __future__ import annotations
 
@@ -23,8 +23,8 @@ import matplotlib.pyplot as plt
 from scripts.make_v02_figures import GRID, INK, INK2, style  # noqa: F401
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = [("v02normal", "+10k normal", "#8a8f98"), ("v02recovery", "+10k recovery starts", "#257de0"),
-          ("v02dagger", "+10k DAgger", "#00b894"), ("v02dart", "+10k DART", "#f47230")]
+GROUPS = [("v02normal", "+10k normal", "#8c8c8c"), ("v02recovery", "+10k recovery starts", "#2b519c"),
+          ("v02dagger", "+10k DAgger", "#007439"), ("v02dart", "+10k DART", "#a83825")]
 PD = ("pd", "PD expert", INK)
 
 

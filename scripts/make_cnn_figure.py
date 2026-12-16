@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 from src.data.preprocess import preprocess, CROP_TOP
 from src.models.pilotnet import PilotNet
 
-INK, INK2 = "#1f2329", "#5b616b"
+INK, INK2 = "#0c0d12", "#666666"
 FRAME = Path.home() / "portfolio-data/vision-driving/raw/v02_recovery_s4/s05/00019.jpg"
 RUN = Path.home() / "portfolio-data/vision-driving/runs/v02dart_s0/best.pt"
 EXPERT = -1.0
@@ -67,7 +67,7 @@ arrow(1396, 1430)
 gx0, gx1, gy = 1440, 1580, 250
 ax.plot([gx0, gx1], [gy, gy], color="#d5d8dc", lw=8, solid_capstyle="butt")
 mid = (gx0 + gx1) / 2; sx = lambda v: mid + v * (gx1 - gx0) / 2
-ax.plot([mid, sx(steer)], [gy, gy], color="#f47230", lw=8, solid_capstyle="butt")
+ax.plot([mid, sx(steer)], [gy, gy], color="#a83825", lw=8, solid_capstyle="butt")
 ax.plot([sx(EXPERT)] * 2, [gy - 12, gy + 12], color=INK, lw=2)
 ax.text(gx0, gy + 22, "−1", ha="center", fontsize=9.5, color=INK2); ax.text(gx1, gy + 22, "+1", ha="center", fontsize=9.5, color=INK2)
 ax.text(mid, gy + 40, f"{steer:+.2f}".replace("-", "−"), ha="center", fontsize=15, color=INK, weight="bold")

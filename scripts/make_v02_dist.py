@@ -28,8 +28,8 @@ from src.evaluation.analyze_blocks import boot_means
 from scripts.make_v02_figures import INK, INK2, style
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = [("v02normal", "+10k normal", "#8a8f98"), ("v02recovery", "+10k recovery starts", "#257de0"),
-          ("v02dagger", "+10k DAgger", "#00b894"), ("v02dart", "+10k DART", "#f47230")]
+GROUPS = [("v02normal", "+10k normal", "#8c8c8c"), ("v02recovery", "+10k recovery starts", "#2b519c"),
+          ("v02dagger", "+10k DAgger", "#007439"), ("v02dart", "+10k DART", "#a83825")]
 V01 = ("v01mb", "v0.1 (no extra data)", "#4a4f57")
 PD = ("pd", "PD expert", INK)
 SHORT = {"v01mb": "v0.1", "v02normal": "norm.", "v02recovery": "rec.", "v02dagger": "DAgg.",
