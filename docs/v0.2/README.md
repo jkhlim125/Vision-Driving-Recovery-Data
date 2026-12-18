@@ -205,7 +205,7 @@ Not listed before the run and not part of any verdict. Scripts: [`scripts/salien
 
 ![Where each model responds](figures/v02_saliency.png)
 
-*VisualBackProp (Bojarski et al. 2017; bilinear upsampling here) for the seed-0 model of each method on three held-out frames. Brighter = stronger response. Titles give each model's steering.*
+*VisualBackProp (Bojarski et al. 2018; bilinear upsampling here) for the seed-0 model of each method on three held-out frames. Brighter = stronger response. Titles give each model's steering.*
 
 - All four models respond to the same things: the lane lines, the road edge and cones.
 - They differ in the steering they give for them. At 2.1 left of the centre the expert steers −1.00; +10k normal gives +0.10, the wrong way, while recovery starts, DART and DAgger give −0.86, −0.81 and −0.43.
