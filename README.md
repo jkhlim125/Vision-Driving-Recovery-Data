@@ -2,7 +2,7 @@
 
 **Portfolio page:** https://jkhlim125.github.io/project-driving.html
 
-Four ways of adding the same 10,000 training frames to a camera-only driving model (PilotNet), compared on how well the model recovers after drifting off the lane. Tested in the DonkeySim simulator on starts, disturbances and tracks outside its training data, with every verdict rule fixed before the evaluation.
+Recovery data for a camera-only driving CNN (PilotNet): four ways of adding the same 10,000 training frames, compared on how well the model recovers after drifting off the lane. Tested in the DonkeySim simulator on starts, disturbances and tracks outside its training data, with every verdict rule fixed before the evaluation.
 
 **Links:** [Detailed results](docs/v0.2/README.md) · [Run log](docs/run-log.md) · [v0.1 baseline](docs/v0.1/README.md) · [Release: models and videos](../../releases/tag/v0.2)
 

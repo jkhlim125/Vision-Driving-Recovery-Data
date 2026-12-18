@@ -59,7 +59,7 @@ Offset {0, ±1, ±2} × heading {0°, ±15°}, 15 cells. 12 blocks, 9,984 episod
 
 ![Recovery by start offset](figures/v02_recovery_by_offset.png)
 
-- The gap opens with the offset. At ±2 and 15°: +10k normal 34%, recovery starts 77%, DAgger 90%, DART 100%.
+- The gap opens with the offset. At ±2 and 15°: +10k normal 34%, recovery starts 76%, DAgger 90%, DART 100%.
 - Even from the centre with a 15° heading, +10k normal fails about one start in five.
 
 ![Open-loop error vs closed-loop recovery](figures/v02_openloop_vs_closedloop.png)
